@@ -1,4 +1,3 @@
-// main.js
 let btn = document.getElementById('btn');
 let inp = document.getElementById('inp');
 let boxes = document.querySelectorAll('.box');
@@ -20,6 +19,7 @@ function dragItem() {
             drag = item;
             item.style.opacity = .5;
         }
+        console.log(d)
         item.ondragend = function() {
             item.style.opacity = 1;
             drag = null;
