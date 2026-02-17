@@ -1,3 +1,4 @@
+// main.js
 let btn = document.getElementById('btn');
 let inp = document.getElementById('inp');
 let boxes = document.querySelectorAll('.box');
