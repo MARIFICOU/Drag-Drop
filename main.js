@@ -19,7 +19,6 @@ function dragItem() {
             drag = item;
             item.style.opacity = .5;
         }
-        console.log('hi')
         item.ondragend = function() {
             item.style.opacity = 1;
             drag = null;
